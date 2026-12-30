@@ -1,0 +1,16 @@
+# Build artifacts
+target/
+*.class
+*.jar
+*.war
+
+# IntelliJ IDEA user-specific files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+*.iml
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
